@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <title>ShopAPI Events Echo Clients</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 900px; margin: 40px auto; line-height: 1.5; }
+    code { background: #eee; padding: 2px 5px; border-radius: 4px; }
+    pre { background: #111; color: #0f0; padding: 16px; min-height: 160px; overflow: auto; }
+  </style>
+</head>
+<body>
+  <h1>ShopAPI Events</h1>
+  <p>Открой консоль браузера: WebSocket и SSE будут получать обновления товаров.</p>
+  <p>Swagger: <a href="/swagger/index.html">/swagger/index.html</a></p>
+  <p>WebSocket endpoint: <code>/api/v1/ws/products</code></p>
+  <p>SSE endpoint: <code>/api/v1/events/products</code></p>
+  <pre id="log"></pre>
+  <script src="/ws-client.js"></script>
+  <script src="/sse-client.js"></script>
+</body>
+</html>
